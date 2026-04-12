@@ -1,0 +1,1 @@
+# Requirements for MPC Vehicle Controller\nCasADi==x.y.z\nOSQP==x.y.z\n
